@@ -1,0 +1,15 @@
+*.txt
+
+signal_log_file.txt
+top_cpu.txt
+top_mem.txt
+
+*.log
+*.bak
+*.tmp
+
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
