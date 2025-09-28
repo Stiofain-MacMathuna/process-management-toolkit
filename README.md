@@ -1,6 +1,6 @@
 # Process Management Toolkit
 
-A Bash-based command-line utility for inspecting and managing system processes. This interactive script offers color-coded output, signal handling, logging, and export options — all wrapped in a user-friendly menu interface.
+A Bash-based command-line utility for inspecting and managing system processes. This interactive script offers color-coded output, signal handling, logging, and export options.
 
 ---
 
